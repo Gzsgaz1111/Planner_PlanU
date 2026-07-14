@@ -1,0 +1,71 @@
+# Product Backlog — Planner App (PlanU)
+
+All user stories for the PlanU planner app, grouped by feature and ordered by priority within each group. Labels shown match the GitHub Issues for each story.
+
+---
+
+## 1. Login / Registration
+
+| # | User Story | Description | Labels |
+|---|---|---|---|
+| 1 | Account registration | Register with name, username, age, and country to create an account | enhancement, priority: high |
+| 2 | Account login | Log in with username and password to access the planner | enhancement, priority: high |
+| 3 | Error feedback on login | Clear error message on invalid credentials | enhancement, priority: high |
+
+## 2. Homepage
+
+| # | User Story | Description | Labels |
+|---|---|---|---|
+| 4 | Display planner on homepage | Monthly calendar view showing each day's plans | enhancement, priority: high |
+| 5 | View welcome message | Personalized welcome with the user's name | enhancement, priority: medium |
+| 6 | View completed tasks section | Separate section tracking completed tasks | enhancement, priority: medium |
+
+## 3. Menu
+
+| # | User Story | Description | Labels |
+|---|---|---|---|
+| 7 | Access menu options | Menu with tasks/plans, reports, profile, and sign-out entries | enhancement, priority: high |
+| 8 | Navigate to planner page | Open the planner configuration page from the menu | enhancement, priority: high |
+| 9 | Navigate to profile | Open the profile page from the menu | enhancement, priority: medium |
+| 10 | Sign out from menu | Securely log out via the menu | enhancement, priority: medium |
+
+## 4. Planner Page
+
+| # | User Story | Description | Labels |
+|---|---|---|---|
+| 11 | Add a new task/plan | Create tasks on the details configuration page | enhancement, priority: high |
+| 12 | Delete a task | Remove tasks to keep the planner current | enhancement, priority: high |
+| 13 | Personalize a task with a tag | Tag tasks Personal / Work / School; one consolidated view | enhancement, priority: high |
+
+## 5. Profile Page
+
+| # | User Story | Description | Labels |
+|---|---|---|---|
+| 14 | View personal information | See registered name, username, age, country | enhancement, priority: medium |
+| 15 | Edit personal information | Update registration details | enhancement, priority: medium |
+| 16 | Save updated information | Persist profile changes app-wide | enhancement, priority: medium |
+| 17 | Update name in header | Header reflects the new name immediately | enhancement, priority: low |
+
+## 6. Reports
+
+| # | User Story | Description | Labels |
+|---|---|---|---|
+| 18 | View weekly reports | Weekly progress summary of tasks | enhancement, priority: medium |
+| 19 | Visualize completed tasks | Chart of completions per weekday | enhancement, priority: medium |
+| 20 | View all tasks in report | Completed and incomplete tasks together | enhancement, priority: low |
+
+## 7. Notifications
+
+| # | User Story | Description | Labels |
+|---|---|---|---|
+| 21 | Enable/disable notifications | Global reminder toggle | enhancement, priority: medium |
+| 22 | Select tasks for notifications | Per-task reminder selection | enhancement, priority: medium |
+| 23 | Set notification times | Morning / afternoon / evening reminder slots | enhancement, priority: low |
+
+---
+
+## Triage Notes
+
+- **Highest priority (build first):** registration/login flow (#1–3), homepage planner view (#4), add/delete/tag tasks (#11–13), and core menu navigation (#7–8) — these form the minimum usable product.
+- **Second wave:** profile management (#14–16), completed-task tracking (#6), reports (#18–19), and notification basics (#21–22).
+- **Nice-to-have:** header name refresh (#17), full-report listing (#20), and multi-slot notification times (#23).
